@@ -1,0 +1,12 @@
+Script ejecutado: 02-blast.sbatch
+Comando de envío: sbatch --parsable --wait 02-blast.sbatch
+Job ID: 5
+
+Consulta de estado: scontrol show job 5
+Extracto de la consulta original:
+JobState=COMPLETED
+ExitCode=0:0
+
+Salida del trabajo (blast-5.out):
+Resultado: resultados/hits-5.tsv
+Número de alineamientos: 2
